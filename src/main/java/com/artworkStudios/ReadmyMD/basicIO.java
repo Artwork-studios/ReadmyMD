@@ -1,9 +1,15 @@
+
 package com.artworkStudios.ReadmyMD;
+
 import java.io.IOException;
- import java.nio.file.*;
-  import java.util.List;
-   import java.util.stream.Collectors;
-    import java.util.stream.StreamSupport;
+import java.nio.file.DirectoryStream;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
+import java.util.List;
+import java.util.stream.Collectors;
+import java.util.stream.StreamSupport;
+
 public class basicIO {
     // Folder where all markdown files are stored
     private final Path folder = Paths.get("markdowns");
@@ -37,3 +43,4 @@ public class basicIO {
         }
     }
 }
+
